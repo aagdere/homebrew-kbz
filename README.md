@@ -193,7 +193,7 @@ checkouts, or a plain folder all work, and nothing else is asked.
 ### Models and effort
 
 Kibitz runs on the models you signed in to: through OpenRouter, or your
-Claude, ChatGPT or Google subscription. Settings → Models & effort schedule
+Claude, ChatGPT or Google subscription. Settings → Models & effort
 sets the model and the effort each kind of session starts with:
 orchestrators, workers and the assistant. It can also lower the effort on a
 schedule, such as on weekends. Every session's model and effort can also be
@@ -210,7 +210,7 @@ Usage: kbz <command>
   setup [server|device|app]   choose what this machine does
   setup device --server <url> <code>
                               make this a device of your Kibitz and pair it, with
-                              the line Settings > Computer controllers shows
+                              the line Settings > HDMI controllers shows
   pair --server <url> <code>  pair this computer controller the same way
   pair                        on your Kibitz server: show a QR code and a short
                               code to pair the Kibitz iPhone app with
@@ -235,7 +235,7 @@ Usage: kbz <command>
 
 Roles:
   server   This is my Kibitz: Runs the Kibitz server here: it works on your repositories, and your apps and devices connect to it.
-  device   Connect this device to my Kibitz: Runs only the device helper: on Linux, a computer controller (an HDMI capture of another computer's screen and a USB keyboard-and-mouse adapter in it), paired with your Kibitz by the line Settings > Computer controllers shows.
+  device   Connect this device to my Kibitz: Runs only the device helper: on Linux, a computer controller (an HDMI capture of another computer's screen and a USB keyboard-and-mouse adapter in it), paired with your Kibitz by the line Settings > HDMI controllers shows.
   app      Just the app: Runs nothing in the background: use the Kibitz apps with a Kibitz that runs elsewhere.
 ```
 
@@ -392,4 +392,4 @@ app's sidebar, and what you saw.
 
 ---
 
-This tap holds the recipes only, `Casks/kbz.rb` and `Formula/kbz.rb`. The release files are in [aagdere/kbz](https://github.com/aagdere/kbz/releases). This page was written for Kibitz 0.1.6178.
+This tap holds the recipes only, `Casks/kbz.rb` and `Formula/kbz.rb`. The release files are in [aagdere/kbz](https://github.com/aagdere/kbz/releases). This page was written for Kibitz 0.1.6192.

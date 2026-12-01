@@ -46,7 +46,7 @@ The screen asks **"What does this Mac do?"** and offers three roles:
   this for a first install. The rest of this page assumes it.
 - **"Connect this device to my Kibitz"**: this Mac is a device of a Kibitz
   that runs on another computer, which can then show and drive it. You add it
-  there, in Settings → Devices.
+  there, in Settings → Your devices.
 - **"Just the app"**: this Mac only runs the app, connected to a Kibitz
   elsewhere. Nothing runs here in the background.
 
@@ -81,7 +81,7 @@ opens, and you only turn its switch on. The list updates by itself. Press
 them later in Settings → This Mac, which shows the same list; until then the
 app shows a line saying which one is missing.
 
-The other two roles then leave the wizard for Settings → Connection, where you
+The other two roles then leave the wizard for Settings → Server connection, where you
 pair with your server.
 
 ## 3. Install Kibitz
@@ -138,11 +138,11 @@ for a fresh one.
 
 Then pick **"The model every session starts on"** and press **"Continue"**.
 The wizard suggests one, a Claude Sonnet where it can. You can change it, and
-choose one per kind of session, in Settings → Models & effort schedule.
+choose one per kind of session, in Settings → Models & effort.
 
 Not ready to sign in yet? Press **"Skip for now"**: setup goes on to the
 next steps, including what agents may do, and sessions start once you sign
-in to a provider in Settings → Models & effort schedule.
+in to a provider in Settings → Models & effort.
 
 ## 6. Name your assistant
 
@@ -276,12 +276,12 @@ If you added no project in step 8, the screen says where to add one, and
 
 - **"Add project"** (the folder button beside the sidebar's project list): a
   folder as a new project, with its own orchestrator.
-- Settings → Connection: the server this app talks to.
+- Settings → Server connection: the server this app talks to.
 - Settings → This Mac: this Mac's role, and the permissions computer use needs.
 - Settings → Assistant: your assistant's name.
-- Settings → Models & effort schedule: models per kind of session.
+- Settings → Models & effort: models per kind of session.
 - Settings → Integrations: the cards from step 8.
-- Settings → Devices: other computers this Kibitz can show and drive.
+- Settings → Your devices: other computers this Kibitz can show and drive.
 
 The wizard does not set up the iPhone app yet.
 
