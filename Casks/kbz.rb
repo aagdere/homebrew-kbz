@@ -1,8 +1,8 @@
 cask "kbz" do
-  version "0.1.6326"
-  sha256 "f13641bf45ea920ce0f9a59f3f6b49d22f40547668b78fde42a45ae279b4a52b"
+  version "0.1.6332"
+  sha256 "86b790289541b48d9b196b435f38c3c138c2feb53ddbcdd79199ce6a39f63aea"
 
-  url "https://github.com/aagdere/kbz/releases/download/v0.1.6326/Kibitz-#{version}-arm64-mac.zip"
+  url "https://github.com/aagdere/kbz/releases/download/v0.1.6332/Kibitz-#{version}-arm64-mac.zip"
   name "Kibitz"
   desc "Run coding agents on your repositories from your Mac and iPhone"
   homepage "https://github.com/aagdere/kbz"
@@ -19,6 +19,8 @@ cask "kbz" do
             launchctl: [
               "app.kibitz.server",
               "app.kibitz.server.logrotate",
+              "app.kibitz.runtime",
+              "app.kibitz.kbz-runtime",
               "dev.aris.kibitz.server",
               "dev.aris.kibitz.server.logrotate",
             ],
@@ -35,6 +37,8 @@ cask "kbz" do
   zap launchctl: [
         "app.kibitz.server",
         "app.kibitz.server.logrotate",
+        "app.kibitz.runtime",
+        "app.kibitz.kbz-runtime",
         "dev.aris.kibitz.server",
         "dev.aris.kibitz.server.logrotate",
       ],

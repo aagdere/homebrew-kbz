@@ -231,6 +231,8 @@ Usage: kbz <command>
                               remove your data too (sessions, projects, settings,
                               saved secrets), after exporting it when asked
   run                         run it (the kbz service does this)
+  runtime                     run the supervisor that keeps turns going across
+                              a server restart (the kbz-runtime service does this)
   version                     show the installed version
 
 Roles:
@@ -392,4 +394,4 @@ app's sidebar, and what you saw.
 
 ---
 
-This tap holds the recipes only, `Casks/kbz.rb` and `Formula/kbz.rb`. The release files are in [aagdere/kbz](https://github.com/aagdere/kbz/releases). This page was written for Kibitz 0.1.6326.
+This tap holds the recipes only, `Casks/kbz.rb` and `Formula/kbz.rb`. The release files are in [aagdere/kbz](https://github.com/aagdere/kbz/releases). This page was written for Kibitz 0.1.6332.
