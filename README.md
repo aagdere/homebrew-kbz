@@ -181,7 +181,7 @@ on your Kibitz server shows the QR code it pairs with.
 The assistant is one conversation that works across all your projects. Type
 on the home screen and it answers: it does quick things itself, hands project
 work to the right orchestrator, and tells you what's going on everywhere.
-Rename it any time in Settings → Assistant.
+Rename it any time in Settings → Account.
 
 ### Adding projects
 
@@ -210,7 +210,7 @@ Usage: kbz <command>
   setup [server|device|app]   choose what this machine does
   setup device --server <url> <code>
                               make this a device of your Kibitz and pair it, with
-                              the line Settings > HDMI controllers shows
+                              the line Settings > Computer use > HDMI controllers shows
   pair --server <url> <code>  pair this computer controller the same way
   pair                        on your Kibitz server: show a QR code and a short
                               code to pair the Kibitz iPhone app with
@@ -237,7 +237,7 @@ Usage: kbz <command>
 
 Roles:
   server   This is my Kibitz: Runs the Kibitz server here: it works on your repositories, and your apps and devices connect to it.
-  device   Connect this device to my Kibitz: Runs only the device helper: on Linux, a computer controller (an HDMI capture of another computer's screen and a USB keyboard-and-mouse adapter in it), paired with your Kibitz by the line Settings > HDMI controllers shows.
+  device   Connect this device to my Kibitz: Runs only the device helper: on Linux, a computer controller (an HDMI capture of another computer's screen and a USB keyboard-and-mouse adapter in it), paired with your Kibitz by the line Settings > Computer use > HDMI controllers shows.
   app      Just the app: Runs nothing in the background: use the Kibitz apps with a Kibitz that runs elsewhere.
 ```
 
@@ -394,4 +394,4 @@ app's sidebar, and what you saw.
 
 ---
 
-This tap holds the recipes only, `Casks/kbz.rb` and `Formula/kbz.rb`. The release files are in [aagdere/kbz](https://github.com/aagdere/kbz/releases). This page was written for Kibitz 0.1.6556.
+This tap holds the recipes only, `Casks/kbz.rb` and `Formula/kbz.rb`. The release files are in [aagdere/kbz](https://github.com/aagdere/kbz/releases). This page was written for Kibitz 0.1.6558.

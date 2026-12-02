@@ -46,7 +46,7 @@ The screen asks **"What does this Mac do?"** and offers three roles:
   this for a first install. The rest of this page assumes it.
 - **"Connect this device to my Kibitz"**: this Mac is a device of a Kibitz
   that runs on another computer, which can then show and drive it. You add it
-  there, in Settings → Your devices.
+  there, in Settings → Computer use.
 - **"Just the app"**: this Mac only runs the app, connected to a Kibitz
   elsewhere. Nothing runs here in the background.
 
@@ -81,7 +81,7 @@ opens, and you only turn its switch on. The list updates by itself. Press
 them later in Settings → This Mac, which shows the same list; until then the
 app shows a line saying which one is missing.
 
-The other two roles then leave the wizard for Settings → Server connection, where you
+The other two roles then leave the wizard for Settings → Pairing & servers, where you
 pair with your server.
 
 ## 3. Install Kibitz
@@ -153,7 +153,7 @@ starts with the plain default, "Assistant".
 Type a name in **"Name"** and press **"Continue"**. Leave the field empty, or
 press **"Skip"**, to keep the default. The sidebar, the home screen and the
 messages it sends into other sessions all use the name you choose. You can
-rename it any time in Settings → Assistant.
+rename it any time in Settings → Account.
 
 ## 7. Choose what agents may do
 
@@ -276,12 +276,12 @@ If you added no project in step 8, the screen says where to add one, and
 
 - **"Add project"** (the folder button beside the sidebar's project list): a
   folder as a new project, with its own orchestrator.
-- Settings → Server connection: the server this app talks to.
+- Settings → Pairing & servers: the server this app talks to.
 - Settings → This Mac: this Mac's role, and the permissions computer use needs.
-- Settings → Assistant: your assistant's name.
+- Settings → Account: your assistant's name.
 - Settings → Models & effort: models per kind of session.
 - Settings → Integrations: the cards from step 8.
-- Settings → Your devices: other computers this Kibitz can show and drive.
+- Settings → Computer use: other computers this Kibitz can show and drive.
 
 The wizard does not set up the iPhone app yet.
 
