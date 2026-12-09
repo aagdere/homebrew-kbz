@@ -151,7 +151,7 @@ checks and the merge.
 
 When an agent needs you, it asks on a card rather than guessing: a decision
 between options, approval for a risky step, a password, or a sign-in code.
-Every card you haven't answered waits in **Waiting for you**. You answer with
+Every card you haven't answered waits in **Inbox**. You answer with
 one tap, or write your own answer, and the agent carries on.
 
 <picture>
@@ -394,4 +394,4 @@ app's sidebar, and what you saw.
 
 ---
 
-This tap holds the recipes only, `Casks/kbz.rb` and `Formula/kbz.rb`. The release files are in [aagdere/kbz](https://github.com/aagdere/kbz/releases). This page was written for Kibitz 0.1.6896.
+This tap holds the recipes only, `Casks/kbz.rb` and `Formula/kbz.rb`. The release files are in [aagdere/kbz](https://github.com/aagdere/kbz/releases). This page was written for Kibitz 0.1.6900.
