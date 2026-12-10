@@ -9,11 +9,11 @@ class Kbz < Formula
   on_macos do
     on_arm do
       url "https://github.com/aagdere/kbz/releases/download/v0.1.6948/kbz-0.1.6948-darwin-arm64.tar.gz"
-      sha256 "b91cf70bf9b8230c207d5c114f8b3f7524ef89984818278f579ee53bcf581484"
+      sha256 "a92eeef7310b481a15c507b8052bdf26665d555638671fe6129022e5b4fdfda1"
     end
     on_intel do
       url "https://github.com/aagdere/kbz/releases/download/v0.1.6948/kbz-0.1.6948-darwin-x64.tar.gz"
-      sha256 "75d3401625c978b5e53a3b2fc1b3d679931e3a4255e5413ee87e279cdf1a0c4a"
+      sha256 "9a320d0021d9941bf506c63874b81e7d42dbedab1f792b4cb3a478fb71d871b1"
     end
   end
 
