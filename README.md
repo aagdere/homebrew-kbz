@@ -233,6 +233,12 @@ Usage: kbz <command>
   run                         run it (the kbz service does this)
   runtime                     run the supervisor that keeps turns going across
                               a server restart (the kbz-runtime service does this)
+  state status|backup|backups show the server's state database, back it up now, or
+                              list its verified backups
+  state restore <backup>      put a backup in the database's place (stop the
+                              server first); "latest" names the newest backup
+  state export [--store <name>] [--out <file>]
+                              write the state database as JSON
   version                     show the installed version
 
 Roles:
@@ -394,4 +400,4 @@ app's sidebar, and what you saw.
 
 ---
 
-This tap holds the recipes only, `Casks/kbz.rb` and `Formula/kbz.rb`. The release files are in [aagdere/kbz](https://github.com/aagdere/kbz/releases). This page was written for Kibitz 0.1.6970.
+This tap holds the recipes only, `Casks/kbz.rb` and `Formula/kbz.rb`. The release files are in [aagdere/kbz](https://github.com/aagdere/kbz/releases). This page was written for Kibitz 0.1.6992.
