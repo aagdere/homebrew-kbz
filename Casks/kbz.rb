@@ -1,8 +1,8 @@
 cask "kbz" do
-  version "0.1.8639"
-  sha256 "4da02fc059cb8efda64f6a104d64a5770b0dcf8fb7df41b25013e3c533363154"
+  version "0.1.8641"
+  sha256 "6a5d415f0a50127d09fb75897d3010c868fc1705cc56300ff5d24c52913d4f8f"
 
-  url "https://github.com/aagdere/kbz/releases/download/v0.1.8639/Kibitz-#{version}-arm64-mac.zip"
+  url "https://github.com/aagdere/kbz/releases/download/v0.1.8641/Kibitz-#{version}-arm64-mac.zip"
   name "Kibitz"
   desc "Run coding agents on your repositories from your Mac and iPhone"
   homepage "https://github.com/aagdere/kbz"
