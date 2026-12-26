@@ -314,7 +314,12 @@ and asks you on a card: **For this session**, **Always in
 The assistant and orchestrators ask on their own card instead: **For this session**,
 **Always in <project>** or **Always, everywhere**, which allows the host for
 every session on the server. A refused command is allowed word for word:
-**Just this time** is one run, and one that may delete something is never kept. A session's engine takes a new list as soon as it is idle, on the
+**Just this time** is one run, and one that may delete something is never kept. When neither Claude Code nor Kibitz can read a command, the card offers
+**Always, when Kibitz can't tell**, for the project or everywhere: such
+commands then run without a question, so one could change or delete something
+first. A command with a deletion, admin rights, a secret, a message or a payment
+in it still asks. Only your tap turns it on, never on Ask before tools, and
+Remove in Settings → Permissions stops it at once. A session's engine takes a new list as soon as it is idle, on the
 same conversation.
 
 `GLM_CONSOLE_ALLOW_DANGEROUS=1` still turns the sandbox off for every session
