@@ -309,10 +309,12 @@ use `PATCH /projects/<id>` with `{"networkAllow": ["api.github.com"]}`, and
 only with the owner's token: a session can never widen its own sandbox.
 
 When a worker's command is blocked, its session says which host was blocked
-and asks you on a card: **Allow for this session**, **Always allow in
+and asks you on a card: **For this session**, **Always in
 <project>** (which adds the host to the project's list) or **Don't allow**.
-The assistant and orchestrators ask on their own card instead: **Allow once** or
-**Always allow**, which allows the host for every session on the server. A session's engine takes a new list as soon as it is idle, on the
+The assistant and orchestrators ask on their own card instead: **For this session**,
+**Always in <project>** or **Always, everywhere**, which allows the host for
+every session on the server. A refused command is allowed word for word:
+**Just this time** is one run, and one that may delete something is never kept. A session's engine takes a new list as soon as it is idle, on the
 same conversation.
 
 `GLM_CONSOLE_ALLOW_DANGEROUS=1` still turns the sandbox off for every session
