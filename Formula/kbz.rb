@@ -1,19 +1,19 @@
 class Kbz < Formula
   desc "Run coding agents on your repositories, from your Mac, iPhone and devices"
   homepage "https://github.com/aagdere/kbz"
-  version "0.1.9510"
+  version "0.1.9513"
   license :cannot_represent
 
   depends_on :macos
 
   on_macos do
     on_arm do
-      url "https://github.com/aagdere/kbz/releases/download/v0.1.9510/kbz-0.1.9510-darwin-arm64.tar.gz"
-      sha256 "cabdd449df42d47dfd6be7ee4a647590874ca88acb5575eee37759a7da0984e2"
+      url "https://github.com/aagdere/kbz/releases/download/v0.1.9513/kbz-0.1.9513-darwin-arm64.tar.gz"
+      sha256 "15a684d736024e763562cc898f8baeb6bbb590e8fb18324685095ee7dbdf7185"
     end
     on_intel do
-      url "https://github.com/aagdere/kbz/releases/download/v0.1.9510/kbz-0.1.9510-darwin-x64.tar.gz"
-      sha256 "3c019f05e990b8f1cb171506ceef491dff65db6faf7e92864741e18916d8033b"
+      url "https://github.com/aagdere/kbz/releases/download/v0.1.9513/kbz-0.1.9513-darwin-x64.tar.gz"
+      sha256 "ce14fa600e69846e83bba539fb0c4fa7f2db5487253e2b10c8037e66dc8f654f"
     end
   end
 
